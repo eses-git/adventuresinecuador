@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  html,
+  body,
+  #root {
+    /* Prevent horizontal overflow on all browsers; clip where supported. */
+    overflow-x: hidden;
+    overflow-x: clip;
+  }
+
+  body {
+    @apply bg-navy font-body text-primary antialiased;
+  }
+
+  /* Enforce sharp corners everywhere — no border-radius on any element. */
+  *,
+  *::before,
+  *::after {
+    border-radius: 0;
+  }
+
+  ::selection {
+    @apply bg-gold text-navy;
+  }
+}
+
+/* Hero height: 100svh avoids mobile address-bar jumps; 100vh is the fallback. */
+.hero-full {
+  min-height: 100vh;
+}
+@supports (height: 100svh) {
+  .hero-full {
+    min-height: 100svh;
+  }
+}
