@@ -28,7 +28,7 @@ export function Footer() {
             <img
               src="/images/ave-logo-titles-2.png"
               alt={brand.name}
-              className="w-40 h-auto object-contain sm:w-48 md:w-52"
+              className="h-auto w-56 object-contain sm:w-64 md:w-72"
             />
             <div className="flex items-center gap-3">
               {socialLinks.map((social) => {
