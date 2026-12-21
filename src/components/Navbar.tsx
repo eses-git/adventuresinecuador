@@ -22,7 +22,7 @@ export function Navbar() {
           <img
             src="/images/ave-logo.png"
             alt={brand.name}
-            className="h-9 w-9 shrink-0 object-contain sm:h-10 sm:w-10"
+            className="h-9 w-9 shrink-0 object-contain sm:h-20 sm:w-20"
           />
           <span className="whitespace-nowrap font-display text-sm font-bold uppercase tracking-[0.18em] text-primary">
             <span className="hidden sm:inline">{brand.name}</span>

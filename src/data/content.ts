@@ -63,6 +63,8 @@ export interface LocalizedContent {
   };
   footer: {
     tagline: string;
+    eyebrow: string;
+    prompt: string;
     contactsTitle: string;
     contacts: ContactItem[];
     whatsapp: string;
@@ -258,6 +260,8 @@ export const content: Record<Language, LocalizedContent> = {
     },
     footer: {
       tagline: 'Explora · Descubre · Vive',
+      eyebrow: 'ALIANZAS',
+      prompt: 'Lleva tu marca a la cima del mundo.',
       contactsTitle: 'Contacto',
       contacts: [
         { label: 'Dirección', email: 'direccion@adventuresinecuador.com' },
@@ -364,6 +368,8 @@ export const content: Record<Language, LocalizedContent> = {
     },
     footer: {
       tagline: 'Explore · Discover · Live',
+      eyebrow: 'PARTNERSHIPS',
+      prompt: 'Take your brand to the summit of the world.',
       contactsTitle: 'Contact',
       contacts: [
         { label: 'Management', email: 'direccion@adventuresinecuador.com' },
