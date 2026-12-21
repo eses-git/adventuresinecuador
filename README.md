@@ -24,7 +24,7 @@ npm run preview  # preview the production build
 
 ## Brand notes
 
-- The brand is always **"Adventures in Ecuador"** (acronym **AVE**).
+- The brand name is localized — **"Aventuras en Ecuador"** (es) / **"Adventures in Ecuador"** (en) — while the acronym is always **AVE**.
 - The `<title>` stays in English regardless of the selected language.
 - The WhatsApp phone number lives only inside the `wa.me/...` hrefs in `src/data/content.ts`; it is never rendered as visible text.
 

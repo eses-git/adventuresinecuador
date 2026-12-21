@@ -16,16 +16,16 @@ export function Navbar() {
       <nav className="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-2 sm:px-6 sm:py-3">
         <a
           href="#hero"
-          aria-label={brand.name}
+          aria-label={t.brandName}
           className="flex min-w-0 items-center gap-2 sm:gap-3"
         >
           <img
             src="/images/ave-logo.png"
-            alt={brand.name}
+            alt={t.brandName}
             className="h-9 w-9 shrink-0 object-contain sm:h-20 sm:w-20"
           />
           <span className="whitespace-nowrap font-display text-sm font-bold uppercase tracking-[0.18em] text-primary">
-            <span className="hidden sm:inline">{brand.name}</span>
+            <span className="hidden sm:inline">{t.brandName}</span>
             <span className="sm:hidden">{brand.acronym}</span>
           </span>
         </a>
@@ -88,7 +88,7 @@ export function Navbar() {
       {menuOpen && (
         <nav
           id="mobile-menu"
-          aria-label={brand.name}
+          aria-label={t.brandName}
           className="border-t border-gold/25 bg-navy/95 backdrop-blur-md md:hidden"
         >
           <ul className="mx-auto flex max-w-7xl flex-col px-4 py-2 sm:px-6">

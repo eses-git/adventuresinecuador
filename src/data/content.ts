@@ -28,6 +28,7 @@ export interface SocialLink {
 }
 
 export interface LocalizedContent {
+  brandName: string;
   nav: { links: NavLink[] };
   hero: {
     eyebrow: string;
@@ -75,7 +76,6 @@ export interface LocalizedContent {
 }
 
 export const brand = {
-  name: 'Adventures in Ecuador',
   acronym: 'AVE',
 } as const;
 
@@ -84,7 +84,7 @@ export const brand = {
  * these hrefs — it is never rendered as visible text anywhere on the page.
  */
 export const whatsappLinks: Record<Language, string> = {
-  es: 'https://wa.me/593988463278?text=Hola%2C%20me%20interesa%20ser%20patrocinador%20de%20CIMA%3A%20Chimborazo%20con%20Adventures%20in%20Ecuador.',
+  es: 'https://wa.me/593988463278?text=Hola%2C%20me%20interesa%20ser%20patrocinador%20de%20CIMA%3A%20Chimborazo%20con%20Aventuras%20en%20Ecuador.',
   en: 'https://wa.me/593988463278?text=Hi%2C%20I%27m%20interested%20in%20sponsoring%20CIMA%3A%20Chimborazo%20with%20Adventures%20in%20Ecuador.',
 };
 
@@ -171,6 +171,7 @@ export const soundtrackCopy: Record<
 
 export const content: Record<Language, LocalizedContent> = {
   es: {
+    brandName: 'Aventuras en Ecuador',
     nav: {
       links: [
         { href: '#about', label: 'El proyecto' },
@@ -179,7 +180,7 @@ export const content: Record<Language, LocalizedContent> = {
       ],
     },
     hero: {
-      eyebrow: 'Adventures in Ecuador presenta',
+      eyebrow: 'Aventuras en Ecuador presenta',
       title: 'CIMA',
       subtitle: 'Chimborazo',
       tagline: 'Solo para quienes miran desde arriba',
@@ -272,13 +273,14 @@ export const content: Record<Language, LocalizedContent> = {
       ],
       whatsapp: 'WhatsApp Business · Alianzas',
       follow: 'Síguenos',
-      copyright: '© 2026 AVE · Adventures in Ecuador. Todos los derechos reservados.',
+      copyright: '© 2026 AVE · Aventuras en Ecuador. Todos los derechos reservados.',
     },
     floatingCta: {
       label: 'Sé Patrocinador',
     },
   },
   en: {
+    brandName: 'Adventures in Ecuador',
     nav: {
       links: [
         { href: '#about', label: 'The project' },
