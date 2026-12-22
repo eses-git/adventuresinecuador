@@ -19,6 +19,7 @@ export interface Feature {
 
 export interface CategoryItem {
   name: string;
+  examples: string;
 }
 
 export interface TierItem {
@@ -62,6 +63,7 @@ export interface LocalizedContent {
   categories: {
     eyebrow: string;
     heading: string;
+    exclusivityNote: string;
     statusLabel: string;
     items: CategoryItem[];
   };
@@ -245,14 +247,33 @@ export const content: Record<Language, LocalizedContent> = {
     categories: {
       eyebrow: 'Exclusividad por categoría',
       heading: '6 categorías exclusivas',
+      exclusivityNote: 'Cupo único por categoría',
       statusLabel: 'Disponible',
       items: [
-        { name: 'Indumentaria y Equipo Outdoor' },
-        { name: 'Energía, Nutrición e Hidratación' },
-        { name: 'Tecnología Portátil y Conectividad' },
-        { name: 'Transporte, Logística y Hospitalidad' },
-        { name: 'Banca, Pagos Digitales y Finanzas' },
-        { name: 'Salud y Protección Personal' },
+        {
+          name: 'Indumentaria y Equipo Outdoor',
+          examples: 'Chaquetas técnicas, calzado de montaña, mochilas, carpas y capas base.',
+        },
+        {
+          name: 'Energía, Nutrición e Hidratación',
+          examples: 'Bebidas isotónicas, geles energéticos, suplementos y alimentos ligeros.',
+        },
+        {
+          name: 'Tecnología Portátil y Conectividad',
+          examples: 'GPS satelital, cámaras de acción, teléfonos satelitales y power banks.',
+        },
+        {
+          name: 'Transporte, Logística y Hospitalidad',
+          examples: 'Transporte 4x4, hospedaje de montaña, equipaje y logística de ruta.',
+        },
+        {
+          name: 'Banca, Pagos Digitales y Finanzas',
+          examples: 'Tarjetas, billeteras digitales, seguros de viaje y soluciones fintech.',
+        },
+        {
+          name: 'Salud y Protección Personal',
+          examples: 'Botiquines, protección solar, repelente y cuidado de la piel.',
+        },
       ],
     },
     tiers: {
@@ -385,14 +406,33 @@ export const content: Record<Language, LocalizedContent> = {
     categories: {
       eyebrow: 'Category exclusivity',
       heading: '6 exclusive categories',
+      exclusivityNote: 'One brand per category',
       statusLabel: 'Available',
       items: [
-        { name: 'Outdoor Apparel & Gear' },
-        { name: 'Energy, Nutrition & Hydration' },
-        { name: 'Portable Tech & Connectivity' },
-        { name: 'Transport, Logistics & Hospitality' },
-        { name: 'Banking, Digital Payments & Finance' },
-        { name: 'Health & Personal Care' },
+        {
+          name: 'Outdoor Apparel & Gear',
+          examples: 'Technical jackets, mountain footwear, backpacks, tents and base layers.',
+        },
+        {
+          name: 'Energy, Nutrition & Hydration',
+          examples: 'Isotonic drinks, energy gels, supplements and lightweight nutrition.',
+        },
+        {
+          name: 'Portable Tech & Connectivity',
+          examples: 'Satellite GPS, action cameras, satellite phones and power banks.',
+        },
+        {
+          name: 'Transport, Logistics & Hospitality',
+          examples: '4x4 transport, mountain lodging, luggage and route logistics.',
+        },
+        {
+          name: 'Banking, Digital Payments & Finance',
+          examples: 'Cards, digital wallets, travel insurance and fintech solutions.',
+        },
+        {
+          name: 'Health & Personal Care',
+          examples: 'First-aid kits, sun protection, repellent and skincare.',
+        },
       ],
     },
     tiers: {
