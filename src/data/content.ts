@@ -98,6 +98,10 @@ export interface LocalizedContent {
     whatsapp: string;
     follow: string;
     copyright: string;
+    credit: {
+      prefix: string;
+      connector: string;
+    };
   };
   floatingCta: { label: string };
 }
@@ -351,6 +355,10 @@ export const content: Record<Language, LocalizedContent> = {
       whatsapp: 'WhatsApp Business · Alianzas',
       follow: 'Síguenos',
       copyright: '© 2026 AVE · Aventuras en Ecuador. Todos los derechos reservados.',
+      credit: {
+        prefix: 'Sitio desarrollado por',
+        connector: 'la división de',
+      },
     },
     floatingCta: {
       label: 'Sé Patrocinador',
@@ -511,6 +519,10 @@ export const content: Record<Language, LocalizedContent> = {
       whatsapp: 'WhatsApp Business · Partnerships',
       follow: 'Follow us',
       copyright: '© 2026 AVE · Adventures in Ecuador. All rights reserved.',
+      credit: {
+        prefix: 'Website built by',
+        connector: 'the division of',
+      },
     },
     floatingCta: {
       label: 'Become a Sponsor',
