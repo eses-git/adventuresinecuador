@@ -20,7 +20,7 @@ npm run preview  # preview the production build
 
 - `src/data/content.ts` — all copy (Spanish + English), WhatsApp links, and social links.
 - `src/context/LanguageContext.tsx` — language state (defaults to Spanish `es`).
-- `src/components/` — UI sections and shared controls (Navbar, Hero, About, Team, Sponsor, Footer, floating CTA, WhatsApp button, icons).
+- `src/components/` — UI sections and shared controls (Navbar, Hero, About, Brand Promise, Categories, Partnership Tiers, Team, Closing CTA, Footer, floating CTA, WhatsApp button, icons).
 
 ## Brand notes
 

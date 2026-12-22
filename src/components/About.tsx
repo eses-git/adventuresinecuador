@@ -18,9 +18,14 @@ export function About() {
           {t.about.paragraph}
         </p>
 
-        <blockquote className="mt-10 border-l-4 border-gold pl-6 font-display text-xl italic text-primary md:text-2xl">
-          {t.about.pullQuote}
-        </blockquote>
+        <div className="mt-10 border-l-4 border-gold bg-surface/40 p-6 sm:p-8">
+          <p className="text-xs font-semibold uppercase tracking-[0.22em] text-gold">
+            {t.about.noteLabel}
+          </p>
+          <p className="mt-3 max-w-3xl text-[15px] leading-relaxed text-muted">
+            {t.about.productionNote}
+          </p>
+        </div>
 
         <figure className="mt-12">
           <div className="border border-gold/25 bg-surface p-2">

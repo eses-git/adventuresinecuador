@@ -9,11 +9,21 @@ export interface TeamMember {
   name: string;
   role: string;
   bio: string;
+  photo: string;
 }
 
 export interface Feature {
   title: string;
   description: string;
+}
+
+export interface CategoryItem {
+  name: string;
+}
+
+export interface TierItem {
+  name: string;
+  tag: string;
 }
 
 export interface ContactItem {
@@ -31,21 +41,35 @@ export interface LocalizedContent {
   brandName: string;
   nav: { links: NavLink[] };
   hero: {
-    eyebrow: string;
     title: string;
     subtitle: string;
-    tagline: string;
     support: string;
     primaryCta: string;
     secondaryCta: string;
-    audioPlay: string;
-    audioPause: string;
   };
   about: {
     eyebrow: string;
     heading: string;
     paragraph: string;
-    pullQuote: string;
+    noteLabel: string;
+    productionNote: string;
+  };
+  brandPromise: {
+    eyebrow: string;
+    heading: string;
+    blocks: Feature[];
+  };
+  categories: {
+    eyebrow: string;
+    heading: string;
+    statusLabel: string;
+    items: CategoryItem[];
+  };
+  tiers: {
+    eyebrow: string;
+    heading: string;
+    note: string;
+    items: TierItem[];
   };
   team: {
     eyebrow: string;
@@ -53,14 +77,14 @@ export interface LocalizedContent {
     subtitle: string;
     members: TeamMember[];
   };
-  sponsor: {
+  closingCta: {
     eyebrow: string;
     heading: string;
-    subtitle: string;
-    features: Feature[];
-    ctaTitle: string;
-    ctaText: string;
-    ctaButton: string;
+    message: string;
+    meetingCallout: string;
+    contactName: string;
+    contactRole: string;
+    button: string;
   };
   footer: {
     tagline: string;
@@ -174,95 +198,125 @@ export const content: Record<Language, LocalizedContent> = {
     brandName: 'Aventuras en Ecuador',
     nav: {
       links: [
-        { href: '#about', label: 'El proyecto' },
-        { href: '#team', label: 'El equipo' },
-        { href: '#sponsor', label: 'Alianzas' },
+        { href: '#about', label: 'Concepto' },
+        { href: '#categories', label: 'Categorías' },
+        { href: '#team', label: 'Equipo' },
+        { href: '#contact', label: 'Alianzas' },
       ],
     },
     hero: {
-      eyebrow: 'Aventuras en Ecuador presenta',
-      title: 'CIMA',
-      subtitle: 'Chimborazo',
-      tagline: 'Solo para quienes miran desde arriba',
+      title: 'CIMA: Chimborazo',
+      subtitle: '12 expediciones reales. Sin filtros. Sin maquillaje.',
       support:
-        'Serie documental cinematográfica · 12 expediciones por la mágica provincia de Chimborazo.',
-      primaryCta: 'Patrocina esta edición',
-      secondaryCta: 'Conoce el proyecto',
-      audioPlay: 'Reproducir música',
-      audioPause: 'Pausar música',
+        'Serie documental cinematográfica narrada en primera persona por el majestuoso Chimborazo.',
+      primaryCta: 'Asegura tu categoría',
+      secondaryCta: 'Explora el proyecto',
     },
     about: {
-      eyebrow: 'Qué es Cima',
-      heading: 'No es publicidad, es historia.',
+      eyebrow: 'El concepto',
+      heading: 'No es publicidad. Es historia real.',
       paragraph:
-        'CIMA es una serie documental de 12 expediciones reales por los paisajes más desafiantes y memorables de Chimborazo. Nacida bajo el sello de AVE, cada episodio documenta la montaña sin filtros, con narrativa cinematográfica y respeto por el territorio.',
-      pullQuote:
-        'Tu marca no va a salir en un banner, va a salir en la cima del mundo.',
+        'Documental en primera persona que viaja como viaja el Ecuador real: sin vehículo propio, en buses interprovinciales, camionetas de carga y largas caminatas a pie, arrancando por la legendaria Nariz del Diablo. CIMA documenta la montaña desde adentro.',
+      noteLabel: 'Nota de producción',
+      productionNote:
+        'Rodaje en campo con postproducción diferida: priorizamos seguridad, logística y una calidad cinematográfica de nivel internacional en cada una de las doce expediciones.',
+    },
+    brandPromise: {
+      eyebrow: 'Promesa de marca',
+      heading: 'Tu marca no sale en un banner. Camina la historia.',
+      blocks: [
+        {
+          title: 'Integración Orgánica',
+          description:
+            'Tu marca vive dentro de la historia, nunca superpuesta. Presencia integrada que suma autenticidad a la narrativa.',
+        },
+        {
+          title: 'Activos Reutilizables',
+          description:
+            'Entregamos piezas audiovisuales y fotográficas de calidad internacional que tu marca puede reutilizar en sus propios canales.',
+        },
+        {
+          title: 'Exclusividad Total',
+          description:
+            'Una sola marca por categoría. Sin competidores dentro de tu segmento durante toda la temporada.',
+        },
+      ],
+    },
+    categories: {
+      eyebrow: 'Exclusividad por categoría',
+      heading: '6 categorías exclusivas',
+      statusLabel: 'Disponible',
+      items: [
+        { name: 'Indumentaria y Equipo Outdoor' },
+        { name: 'Energía, Nutrición e Hidratación' },
+        { name: 'Tecnología Portátil y Conectividad' },
+        { name: 'Transporte, Logística y Hospitalidad' },
+        { name: 'Banca, Pagos Digitales y Finanzas' },
+        { name: 'Salud y Protección Personal' },
+      ],
+    },
+    tiers: {
+      eyebrow: 'Modelo de alianza',
+      heading: '3 niveles de alianza',
+      note: 'Sin precios fijos: cada propuesta se diseña a medida de tu marca y tus objetivos.',
+      items: [
+        { name: 'Auspiciante Principal', tag: 'Exclusivo de Temporada' },
+        { name: 'Aliado de Expedición / Episodio', tag: '' },
+        { name: 'Alianza Técnica / Canje Estructurado', tag: '' },
+      ],
     },
     team: {
-      eyebrow: 'El equipo fundador',
+      eyebrow: 'El equipo',
       heading: 'Quienes lideran la expedición',
       subtitle:
         'Cinco áreas alineadas para hacer de esta primera edición un estándar cinematográfico y comercial.',
       members: [
         {
           name: 'Carlos Calderón',
-          role: 'Director y Fundador',
-          bio: 'Líder creativo de AVE. Dirige la visión narrativa de CIMA y la estrategia general de la serie.',
+          role: 'Director Fundador & Protagonista',
+          bio: 'Lidera la visión narrativa de CIMA y protagoniza la travesía.',
+          photo: '/images/personas/gabo.jpeg',
         },
         {
           name: 'Napo',
-          role: 'Director de Rutas',
-          bio: 'Guía de montaña y profundo conocedor del territorio. Planifica y asegura cada una de las doce expediciones.',
+          role: 'Director de Rutas & Segunda Cámara',
+          bio: 'Diseña y asegura cada ruta sobre el terreno como segunda cámara.',
+          photo: '/images/personas/napo.jpeg',
         },
         {
           name: 'Estera',
-          role: 'Directora de Marketing',
-          bio: 'Construye el posicionamiento de la serie y conecta la marca con audiencias y aliados estratégicos.',
+          role: 'Directora de Marketing & Edición',
+          bio: 'Construye el posicionamiento y el acabado editorial de la serie.',
+          photo: '/images/personas/estera.jpeg',
         },
         {
           name: 'Daría',
           role: 'Directora Comercial',
-          bio: 'Lidera las alianzas y el modelo de auspicios de la primera edición de CIMA.',
+          bio: 'Lidera las alianzas y el modelo de auspicios de la primera edición.',
+          photo: '/images/personas/darja.jpeg',
         },
         {
           name: 'Oksana',
           role: 'Directora Financiera',
-          bio: 'Garantiza la sostenibilidad y la transparencia financiera de cada etapa de producción.',
+          bio: 'Garantiza transparencia y sostenibilidad financiera en cada etapa.',
+          photo: '/images/personas/oksana.jpeg',
         },
       ],
     },
-    sponsor: {
-      eyebrow: 'Alianzas y auspicios',
-      heading: 'Súmate a la primera edición',
-      subtitle:
-        'Buscamos marcas que quieran asociar su nombre a una historia real, audaz y perdurable en Ecuador.',
-      features: [
-        {
-          title: 'Integración orgánica',
-          description:
-            'Llevamos tu marca a la narrativa, no la superponemos. Presencia integrada que suma valor a la historia.',
-        },
-        {
-          title: 'Material audiovisual de alto nivel',
-          description:
-            'Producción cinematográfica de calidad internacional, pensada para representar tu marca con prestigio.',
-        },
-        {
-          title: 'Impacto de largo plazo',
-          description:
-            'Una pieza audiovisual perdurable que sigue generando valor y conversación mucho después del estreno.',
-        },
-      ],
-      ctaTitle: 'Solicita el deck comercial',
-      ctaText:
-        'Pide el deck comercial de la primera temporada y asegura un espacio para tu marca antes del rodaje.',
-      ctaButton: 'Hablar con alianzas por WhatsApp',
+    closingCta: {
+      eyebrow: 'Cierre',
+      heading: 'Asegura tu categoría antes de que iniciemos ruta.',
+      message:
+        'Agenda una reunión de 15 minutos y reserva la exclusividad de tu categoría antes de que el rodaje comience.',
+      meetingCallout: 'Reunión de 15 minutos · Sin compromiso',
+      contactName: 'Daría',
+      contactRole: 'Directora Comercial',
+      button: 'Hablar con Daría por WhatsApp',
     },
     footer: {
       tagline: 'Explora · Descubre · Vive',
       eyebrow: 'ALIANZAS',
-      prompt: 'Lleva tu marca a la cima del mundo.',
+      prompt: 'Asegura tu categoría antes de que iniciemos ruta.',
       contactsTitle: 'Contacto',
       contacts: [
         { label: 'Dirección', email: 'direccion@adventuresinecuador.com' },
@@ -279,99 +333,130 @@ export const content: Record<Language, LocalizedContent> = {
       label: 'Sé Patrocinador',
     },
   },
+
   en: {
     brandName: 'Adventures in Ecuador',
     nav: {
       links: [
-        { href: '#about', label: 'The project' },
-        { href: '#team', label: 'The team' },
-        { href: '#sponsor', label: 'Partnerships' },
+        { href: '#about', label: 'Concept' },
+        { href: '#categories', label: 'Categories' },
+        { href: '#team', label: 'Team' },
+        { href: '#contact', label: 'Partnerships' },
       ],
     },
     hero: {
-      eyebrow: 'Adventures in Ecuador presents',
-      title: 'CIMA',
-      subtitle: 'Chimborazo',
-      tagline: 'Only for those who look from above',
+      title: 'CIMA: Chimborazo',
+      subtitle: '12 real expeditions. Unfiltered. Unstaged.',
       support:
-        'Cinematic documentary series · 12 expeditions through the magical province of Chimborazo.',
-      primaryCta: 'Sponsor this edition',
-      secondaryCta: 'Discover the project',
-      audioPlay: 'Play music',
-      audioPause: 'Pause music',
+        'A cinematic documentary series told in first person through the majestic Chimborazo.',
+      primaryCta: 'Secure your category',
+      secondaryCta: 'Explore the project',
     },
     about: {
-      eyebrow: 'What is Cima',
-      heading: "It's not advertising, it's history.",
+      eyebrow: 'The concept',
+      heading: "It's not advertising. It's real history.",
       paragraph:
-        'CIMA is a documentary series of 12 real expeditions through the most challenging and memorable landscapes of Chimborazo. Born under the AVE brand, each episode documents the mountain unfiltered, with cinematic storytelling and respect for the territory.',
-      pullQuote:
-        "Your brand won't be on a banner, it will be at the summit of the world.",
+        "A first-person documentary that travels the way real Ecuador travels: no private vehicle — interprovincial buses, pickup trucks and long treks on foot, starting with the legendary Devil's Nose (Nariz del Diablo). CIMA documents the mountain from within.",
+      noteLabel: 'Production note',
+      productionNote:
+        'Field filming with deferred post-production: we prioritize safety, logistics and world-class cinematic quality across all twelve expeditions.',
+    },
+    brandPromise: {
+      eyebrow: 'Brand promise',
+      heading: "Your brand isn't on a banner. It walks the story.",
+      blocks: [
+        {
+          title: 'Organic Integration',
+          description:
+            'Your brand lives inside the story, never pasted on top. Integrated presence that adds authenticity to the narrative.',
+        },
+        {
+          title: 'Reusable Assets',
+          description:
+            'We deliver world-class photo and video assets your brand can reuse across its own channels.',
+        },
+        {
+          title: 'Total Exclusivity',
+          description:
+            'One brand per category. No competitors within your segment for the entire season.',
+        },
+      ],
+    },
+    categories: {
+      eyebrow: 'Category exclusivity',
+      heading: '6 exclusive categories',
+      statusLabel: 'Available',
+      items: [
+        { name: 'Outdoor Apparel & Gear' },
+        { name: 'Energy, Nutrition & Hydration' },
+        { name: 'Portable Tech & Connectivity' },
+        { name: 'Transport, Logistics & Hospitality' },
+        { name: 'Banking, Digital Payments & Finance' },
+        { name: 'Health & Personal Care' },
+      ],
+    },
+    tiers: {
+      eyebrow: 'Partnership model',
+      heading: '3 partnership tiers',
+      note: 'No fixed prices: every proposal is tailored to your brand and goals.',
+      items: [
+        { name: 'Lead Season Sponsor', tag: 'Season Exclusive' },
+        { name: 'Expedition / Episode Partner', tag: '' },
+        { name: 'Technical Partner / Structured Barter', tag: '' },
+      ],
     },
     team: {
-      eyebrow: 'The founding team',
+      eyebrow: 'The team',
       heading: 'Those leading the expedition',
       subtitle:
         'Five areas aligned to make this first edition a cinematic and commercial standard.',
       members: [
         {
           name: 'Carlos Calderón',
-          role: 'Director & Founder',
-          bio: 'Creative lead of AVE. He steers the narrative vision of CIMA and the overall strategy of the series.',
+          role: 'Founding Director & Protagonist',
+          bio: 'Leads the narrative vision of CIMA and stars in the journey.',
+          photo: '/images/personas/gabo.jpeg',
         },
         {
           name: 'Napo',
-          role: 'Route Director',
-          bio: 'Mountain guide with deep knowledge of the territory. He plans and secures each of the twelve expeditions.',
+          role: 'Route Director & Second Camera',
+          bio: 'Designs and secures every route on the ground as second camera.',
+          photo: '/images/personas/napo.jpeg',
         },
         {
           name: 'Estera',
-          role: 'Marketing Director',
-          bio: 'She builds the positioning of the series and connects the brand with audiences and strategic partners.',
+          role: 'Marketing & Editing Director',
+          bio: 'Builds the positioning and the editorial finish of the series.',
+          photo: '/images/personas/estera.jpeg',
         },
         {
           name: 'Daría',
           role: 'Commercial Director',
-          bio: "She leads the partnerships and the sponsorship model of CIMA's first edition.",
+          bio: "Leads the partnerships and sponsorship model of the first edition.",
+          photo: '/images/personas/daria.jpeg',
         },
         {
           name: 'Oksana',
           role: 'Financial Director',
-          bio: 'She ensures the sustainability and financial transparency of every production stage.',
+          bio: 'Ensures transparency and financial sustainability at every stage.',
+          photo: '/images/personas/oksana.jpeg',
         },
       ],
     },
-    sponsor: {
-      eyebrow: 'Partnerships & sponsorship',
-      heading: 'Join the first edition',
-      subtitle:
-        "We're looking for brands that want to associate their name with a real, bold, and enduring story in Ecuador.",
-      features: [
-        {
-          title: 'Organic integration',
-          description:
-            'We bring your brand into the narrative instead of pasting it on. Integrated presence that adds value to the story.',
-        },
-        {
-          title: 'High-level audiovisual content',
-          description:
-            'World-class cinematic production, designed to represent your brand with prestige.',
-        },
-        {
-          title: 'Long-term impact',
-          description:
-            'An enduring audiovisual piece that keeps generating value and conversation long after release.',
-        },
-      ],
-      ctaTitle: 'Request the commercial deck',
-      ctaText:
-        "Request the first season's commercial deck and secure a space for your brand before filming begins.",
-      ctaButton: 'Talk to Partnerships on WhatsApp',
+    closingCta: {
+      eyebrow: 'Next step',
+      heading: 'Secure your category before we hit the trail.',
+      message:
+        'Book a 15-minute call and reserve category exclusivity before filming begins.',
+      meetingCallout: '15-minute meeting · No commitment',
+      contactName: 'Daría',
+      contactRole: 'Commercial Director',
+      button: 'Talk to Daría on WhatsApp',
     },
     footer: {
       tagline: 'Explore · Discover · Live',
       eyebrow: 'PARTNERSHIPS',
-      prompt: 'Take your brand to the summit of the world.',
+      prompt: 'Secure your category before we hit the trail.',
       contactsTitle: 'Contact',
       contacts: [
         { label: 'Management', email: 'direccion@adventuresinecuador.com' },
