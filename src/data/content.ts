@@ -24,7 +24,7 @@ export interface CategoryItem {
 
 export interface TierItem {
   name: string;
-  tag: string;
+  tag?: string;
 }
 
 export interface ContactItem {
@@ -43,7 +43,8 @@ export interface LocalizedContent {
   nav: { links: NavLink[] };
   hero: {
     title: string;
-    subtitle: string;
+    edition: string;
+    tagline: string;
     support: string;
     primaryCta: string;
     secondaryCta: string;
@@ -207,10 +208,11 @@ export const content: Record<Language, LocalizedContent> = {
       ],
     },
     hero: {
-      title: 'CIMA: Chimborazo',
-      subtitle: '12 expediciones reales. Sin filtros. Sin maquillaje.',
+      title: 'CIMA',
+      edition: 'Chimborazo',
+      tagline: '12 expediciones reales. Sin filtros. Sin maquillaje.',
       support:
-        'Serie documental cinematográfica narrada en primera persona por el majestuoso Chimborazo.',
+        'Serie documental en primera persona por Chimborazo: terminales, buses, rutas reales y postproducción diferida.',
       primaryCta: 'Asegura tu categoría',
       secondaryCta: 'Explora el proyecto',
     },
@@ -282,8 +284,8 @@ export const content: Record<Language, LocalizedContent> = {
       note: 'Sin precios fijos: cada propuesta se diseña a medida de tu marca y tus objetivos.',
       items: [
         { name: 'Auspiciante Principal', tag: 'Exclusivo de Temporada' },
-        { name: 'Aliado de Expedición / Episodio', tag: '' },
-        { name: 'Alianza Técnica / Canje Estructurado', tag: '' },
+        { name: 'Aliado de Expedición / Episodio', tag: '1 a 3 Episodios' },
+        { name: 'Alianza Técnica / Canje Estructurado', tag: 'Equipo o Mixto' },
       ],
     },
     team: {
@@ -314,7 +316,7 @@ export const content: Record<Language, LocalizedContent> = {
           name: 'Daría',
           role: 'Directora Comercial',
           bio: 'Lidera las alianzas y el modelo de auspicios de la primera edición.',
-          photo: '/images/personas/darja.jpeg',
+          photo: '/images/personas/daria.jpeg',
         },
         {
           name: 'Oksana',
@@ -366,10 +368,11 @@ export const content: Record<Language, LocalizedContent> = {
       ],
     },
     hero: {
-      title: 'CIMA: Chimborazo',
-      subtitle: '12 real expeditions. Unfiltered. Unstaged.',
+      title: 'CIMA',
+      edition: 'Chimborazo',
+      tagline: '12 real expeditions. Unfiltered. Unstaged.',
       support:
-        'A cinematic documentary series told in first person through the majestic Chimborazo.',
+        'First-person documentary series across Chimborazo: terminals, buses, real routes, and deferred post-production.',
       primaryCta: 'Secure your category',
       secondaryCta: 'Explore the project',
     },
@@ -441,8 +444,8 @@ export const content: Record<Language, LocalizedContent> = {
       note: 'No fixed prices: every proposal is tailored to your brand and goals.',
       items: [
         { name: 'Lead Season Sponsor', tag: 'Season Exclusive' },
-        { name: 'Expedition / Episode Partner', tag: '' },
-        { name: 'Technical Partner / Structured Barter', tag: '' },
+        { name: 'Expedition / Episode Partner', tag: '1–3 Episodes' },
+        { name: 'Technical Partner / Structured Barter', tag: 'Gear or Hybrid' },
       ],
     },
     team: {
@@ -472,7 +475,7 @@ export const content: Record<Language, LocalizedContent> = {
         {
           name: 'Daría',
           role: 'Commercial Director',
-          bio: "Leads the partnerships and sponsorship model of the first edition.",
+          bio: 'Leads the partnerships and sponsorship model of the first edition.',
           photo: '/images/personas/daria.jpeg',
         },
         {
