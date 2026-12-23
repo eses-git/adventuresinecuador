@@ -42,6 +42,7 @@ export interface LocalizedContent {
   brandName: string;
   nav: { links: NavLink[] };
   hero: {
+    eyebrow: string;
     title: string;
     edition: string;
     tagline: string;
@@ -53,8 +54,7 @@ export interface LocalizedContent {
     eyebrow: string;
     heading: string;
     paragraph: string;
-    noteLabel: string;
-    productionNote: string;
+    pullQuote: string;
   };
   brandPromise: {
     eyebrow: string;
@@ -212,22 +212,22 @@ export const content: Record<Language, LocalizedContent> = {
       ],
     },
     hero: {
+      eyebrow: 'Aventuras en Ecuador presenta',
       title: 'CIMA',
       edition: 'Chimborazo',
-      tagline: '12 expediciones reales. Sin filtros. Sin maquillaje.',
+      tagline: 'Solo para quienes miran desde arriba',
       support:
-        'Serie documental en primera persona por Chimborazo: terminales, buses, rutas reales y postproducción diferida.',
+        'Serie documental cinematográfica · 12 expediciones por la mágica provincia de Chimborazo.',
       primaryCta: 'Asegura tu categoría',
       secondaryCta: 'Explora el proyecto',
     },
     about: {
       eyebrow: 'El concepto',
-      heading: 'No es publicidad. Es historia real.',
+      heading: 'No es publicidad, es historia.',
       paragraph:
-        'Documental en primera persona que viaja como viaja el Ecuador real: sin vehículo propio, en buses interprovinciales, camionetas de carga y largas caminatas a pie, arrancando por la legendaria Nariz del Diablo. CIMA documenta la montaña desde adentro.',
-      noteLabel: 'Nota de producción',
-      productionNote:
-        'Rodaje en campo con postproducción diferida: priorizamos seguridad, logística y una calidad cinematográfica de nivel internacional en cada una de las doce expediciones.',
+        'CIMA es una serie documental de 12 expediciones reales por los paisajes más desafiantes y memorables de Chimborazo. Nacida bajo el sello de AVE, cada episodio documenta la montaña sin filtros, con narrativa cinematográfica y respeto por el territorio.',
+      pullQuote:
+        'Tu marca no va a salir en un banner, va a salir en la cima del mundo.',
     },
     brandPromise: {
       eyebrow: 'Promesa de marca',
@@ -300,32 +300,32 @@ export const content: Record<Language, LocalizedContent> = {
       members: [
         {
           name: 'Carlos Calderón',
-          role: 'Director Fundador & Protagonista',
-          bio: 'Lidera la visión narrativa de CIMA y protagoniza la travesía.',
+          role: 'Director y Fundador',
+          bio: 'Líder creativo de AVE. Dirige la visión narrativa de CIMA y la estrategia general de la serie.',
           photo: '/images/personas/gabo.jpeg',
         },
         {
           name: 'Napo',
-          role: 'Director de Rutas & Segunda Cámara',
-          bio: 'Diseña y asegura cada ruta sobre el terreno como segunda cámara.',
+          role: 'Director de Rutas',
+          bio: 'Guía de montaña y profundo conocedor del territorio. Planifica y asegura cada una de las doce expediciones.',
           photo: '/images/personas/napo.jpeg',
         },
         {
           name: 'Estera',
-          role: 'Directora de Marketing & Edición',
-          bio: 'Construye el posicionamiento y el acabado editorial de la serie.',
+          role: 'Directora de Marketing',
+          bio: 'Construye el posicionamiento de la serie y conecta la marca con audiencias y aliados estratégicos.',
           photo: '/images/personas/estera.jpeg',
         },
         {
           name: 'Daría',
           role: 'Directora Comercial',
-          bio: 'Lidera las alianzas y el modelo de auspicios de la primera edición.',
+          bio: 'Lidera las alianzas y el modelo de auspicios de la primera edición de CIMA.',
           photo: '/images/personas/daria.jpeg',
         },
         {
           name: 'Oksana',
           role: 'Directora Financiera',
-          bio: 'Garantiza transparencia y sostenibilidad financiera en cada etapa.',
+          bio: 'Garantiza la sostenibilidad y la transparencia financiera de cada etapa de producción.',
           photo: '/images/personas/oksana.jpeg',
         },
       ],
@@ -354,7 +354,7 @@ export const content: Record<Language, LocalizedContent> = {
       ],
       whatsapp: 'WhatsApp Business · Alianzas',
       follow: 'Síguenos',
-      copyright: '© 2026 AVE · Aventuras en Ecuador. Todos los derechos reservados.',
+      copyright: '© 2026 AVE · Adventures in Ecuador. Todos los derechos reservados.',
       credit: {
         prefix: 'Sitio desarrollado por',
         connector: 'la división de',
@@ -376,22 +376,22 @@ export const content: Record<Language, LocalizedContent> = {
       ],
     },
     hero: {
+      eyebrow: 'Adventures in Ecuador presents',
       title: 'CIMA',
       edition: 'Chimborazo',
-      tagline: '12 real expeditions. Unfiltered. Unstaged.',
+      tagline: 'Only for those who look from above',
       support:
-        'First-person documentary series across Chimborazo: terminals, buses, real routes, and deferred post-production.',
+        'Cinematic documentary series · 12 expeditions through the magical province of Chimborazo.',
       primaryCta: 'Secure your category',
       secondaryCta: 'Explore the project',
     },
     about: {
       eyebrow: 'The concept',
-      heading: "It's not advertising. It's real history.",
+      heading: "It's not advertising, it's history.",
       paragraph:
-        "A first-person documentary that travels the way real Ecuador travels: no private vehicle — interprovincial buses, pickup trucks and long treks on foot, starting with the legendary Devil's Nose (Nariz del Diablo). CIMA documents the mountain from within.",
-      noteLabel: 'Production note',
-      productionNote:
-        'Field filming with deferred post-production: we prioritize safety, logistics and world-class cinematic quality across all twelve expeditions.',
+        'CIMA is a documentary series of 12 real expeditions through the most challenging and memorable landscapes of Chimborazo. Born under the AVE brand, each episode documents the mountain unfiltered, with cinematic storytelling and respect for the territory.',
+      pullQuote:
+        "Your brand won't be on a banner, it will be at the summit of the world.",
     },
     brandPromise: {
       eyebrow: 'Brand promise',
@@ -464,32 +464,32 @@ export const content: Record<Language, LocalizedContent> = {
       members: [
         {
           name: 'Carlos Calderón',
-          role: 'Founding Director & Protagonist',
-          bio: 'Leads the narrative vision of CIMA and stars in the journey.',
+          role: 'Director & Founder',
+          bio: 'Creative lead of AVE. He steers the narrative vision of CIMA and the overall strategy of the series.',
           photo: '/images/personas/gabo.jpeg',
         },
         {
           name: 'Napo',
-          role: 'Route Director & Second Camera',
-          bio: 'Designs and secures every route on the ground as second camera.',
+          role: 'Route Director',
+          bio: 'Mountain guide with deep knowledge of the territory. He plans and secures each of the twelve expeditions.',
           photo: '/images/personas/napo.jpeg',
         },
         {
           name: 'Estera',
-          role: 'Marketing & Editing Director',
-          bio: 'Builds the positioning and the editorial finish of the series.',
+          role: 'Marketing Director',
+          bio: 'She builds the positioning of the series and connects the brand with audiences and strategic partners.',
           photo: '/images/personas/estera.jpeg',
         },
         {
           name: 'Daría',
           role: 'Commercial Director',
-          bio: 'Leads the partnerships and sponsorship model of the first edition.',
+          bio: "She leads the partnerships and the sponsorship model of CIMA's first edition.",
           photo: '/images/personas/daria.jpeg',
         },
         {
           name: 'Oksana',
           role: 'Financial Director',
-          bio: 'Ensures transparency and financial sustainability at every stage.',
+          bio: 'She ensures the sustainability and financial transparency of every production stage.',
           photo: '/images/personas/oksana.jpeg',
         },
       ],

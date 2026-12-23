@@ -5,6 +5,7 @@ import { WhatsAppButton } from './WhatsAppButton';
 import { SoundtrackPreview } from './SoundtrackPreview';
 import { CloseIcon } from './icons';
 
+const BACKDROP_SRC = '/images/hero.jpeg';
 const POSTER_SRC = '/images/plakatcima.jpeg';
 
 export function Hero() {
@@ -15,7 +16,6 @@ export function Hero() {
   const [posterOpen, setPosterOpen] = useState(false);
   const backdropRef = useRef<HTMLDivElement | null>(null);
 
-  // Scroll-linked parallax with prefers-reduced-motion support.
   useEffect(() => {
     const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
     if (reduced.matches) return;
@@ -28,11 +28,11 @@ export function Hero() {
 
     const apply = () => {
       rafId = 0;
-      layer.style.transform = `translate3d(0, ${latest}px, 0) scale(1.12)`;
+      layer.style.transform = `translate3d(0, ${latest}px, 0) scale(1.03)`;
     };
 
     const handleScroll = () => {
-      latest = Math.min(window.scrollY * 0.25, 64);
+      latest = Math.min(window.scrollY * 0.14, 36);
       if (!rafId) {
         rafId = requestAnimationFrame(apply);
       }
@@ -47,7 +47,6 @@ export function Hero() {
     };
   }, []);
 
-  // Poster modal: Escape + body scroll lock.
   useEffect(() => {
     if (!posterOpen) return;
 
@@ -64,95 +63,83 @@ export function Hero() {
     };
   }, [posterOpen]);
 
+  const presentsLabel = language === 'es' ? 'PRESENTA' : 'PRESENTS';
+
   return (
-    <section id="hero" className="relative overflow-hidden rounded-none bg-[#0A1628]">
-      {/* Parallax ambient poster backdrop */}
+    <section
+      id="hero"
+      className="relative flex min-h-[94vh] items-center justify-center overflow-hidden rounded-none bg-[#0A1628] pt-20 sm:pt-24"
+    >
+      {/* Full-bleed Chimborazo backdrop — summit framed below navbar */}
       <div
         ref={backdropRef}
         aria-hidden="true"
-        className="pointer-events-none absolute inset-0 scale-110 will-change-transform"
+        className="pointer-events-none absolute inset-0 will-change-transform"
       >
         <img
-          src={POSTER_SRC}
+          src={BACKDROP_SRC}
           alt=""
           decoding="sync"
-          className="h-full w-full object-cover object-top opacity-30 blur-2xl saturate-125"
+          className="h-full w-full object-cover object-[50%_18%] opacity-70 contrast-105"
         />
       </div>
 
-      {/* Subtle gold radial glow + deep navy editorial scrim */}
+      {/* Soft center vignette + light top fade so the volcano crest stays visible */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_78%_35%,rgba(200,168,96,0.14),transparent_55%)]"
+        className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(10,22,40,0.34)_0%,rgba(10,22,40,0.82)_80%)]"
       />
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-0 bg-gradient-to-b from-[#0A1628]/85 via-[#0A1628]/55 to-[#0A1628]"
+        className="pointer-events-none absolute inset-0 bg-gradient-to-b from-[#0A1628]/45 via-transparent to-[#0A1628]"
       />
 
-      <div className="relative z-10 mx-auto grid w-full max-w-7xl grid-cols-1 items-center gap-10 px-4 py-16 sm:px-6 md:gap-16 lg:grid-cols-12 lg:px-8 lg:py-24">
-        <div className="lg:col-span-7">
-          <div className="inline-flex items-center gap-3 border-l-2 border-[#C8A860] pl-3">
-            <span className="text-xs font-semibold uppercase tracking-[0.3em] text-[#C8A860]">
-              {t.brandName}
-            </span>
-          </div>
+      {/* Centered cinema title stack (no poster card) */}
+      <div className="relative z-10 mx-auto w-full max-w-5xl px-4 py-24 text-center sm:px-6 lg:py-32">
+        <p className="font-display text-sm font-semibold uppercase tracking-[0.42em] text-[#F4F5F7]/85 sm:text-base">
+          {t.brandName}
+        </p>
 
-          <h1 className="mt-5 uppercase leading-[0.98]">
-            <span className="block font-display text-5xl font-semibold tracking-[0.08em] text-[#C8A860] sm:text-7xl">
-              {t.hero.title}
-            </span>
-            <span className="mt-1 block font-sans text-4xl font-bold tracking-[0.04em] text-[#F4F4F2] sm:text-6xl">
-              {t.hero.edition}
-            </span>
-          </h1>
+        <h1 className="mt-4 font-display uppercase text-[#F4F5F7]">
+          <span className="mb-3 block text-base font-semibold tracking-[0.45em] text-[#C8A860]/90 sm:text-xl">
+            {presentsLabel}
+          </span>
+          <span className="block bg-gradient-to-b from-[#E5C983] via-[#C8A860] to-[#9A7A3A] bg-clip-text text-7xl font-bold tracking-[0.26em] text-transparent drop-shadow-[0_10px_34px_rgba(0,0,0,0.85)] sm:text-9xl">
+            {t.hero.title}
+          </span>
+          <span className="mt-3 block text-3xl font-medium tracking-[0.42em] text-[#F4F5F7] sm:text-5xl">
+            {t.hero.edition}
+          </span>
+        </h1>
 
-          <p className="mt-5 max-w-xl font-body text-lg font-medium leading-relaxed text-[#F4F4F2]/95 sm:text-xl">
-            {t.hero.tagline}
-          </p>
+        <div className="mx-auto my-7 h-px w-32 bg-[#C8A860]/70" />
 
-          <p className="mt-3 max-w-xl text-sm leading-relaxed text-muted sm:text-base">
-            {t.hero.support}
-          </p>
+        <p className="mx-auto max-w-3xl font-display text-xl italic tracking-[0.12em] text-[#C8A860] sm:text-3xl">
+          {t.hero.tagline}
+        </p>
 
-          <div className="mt-8 flex flex-col items-stretch gap-3 sm:flex-row sm:items-center sm:gap-4">
-            <WhatsAppButton
-              href={whatsappLinks[language]}
-              label={t.hero.primaryCta}
-              className="w-full sm:w-auto"
-            />
-            <a
-              href="#about"
-              className="inline-flex min-h-[48px] w-full items-center justify-center rounded-none border border-[#C8A860]/70 bg-[#0A1628]/60 px-6 py-3.5 text-sm font-semibold uppercase tracking-wider text-primary transition-colors hover:border-[#C8A860] hover:bg-[#C8A860]/15 sm:w-auto"
-            >
-              {t.hero.secondaryCta}
-            </a>
-          </div>
-        </div>
+        <p className="mx-auto mt-4 max-w-2xl font-body text-base leading-relaxed text-[#9BA6B2] sm:text-lg">
+          {t.hero.support}
+        </p>
 
-        <div className="lg:col-span-5">
+        <div className="mt-10 flex flex-col items-center justify-center gap-3.5 sm:flex-row sm:gap-4">
+          <WhatsAppButton
+            href={whatsappLinks[language]}
+            label={t.hero.primaryCta}
+            className="min-h-[54px] w-full px-8 text-base sm:w-auto"
+          />
+          <a
+            href="#about"
+            className="inline-flex min-h-[54px] w-full items-center justify-center rounded-none border border-[#C8A860]/75 bg-[#0A1628]/70 px-7 py-3.5 text-sm font-semibold uppercase tracking-wider text-[#F4F5F7] transition-colors hover:border-[#C8A860] hover:bg-[#C8A860]/15 sm:w-auto"
+          >
+            {t.hero.secondaryCta}
+          </a>
           <button
             type="button"
             onClick={() => setPosterOpen(true)}
-            aria-label={art.openLabel}
-            className="group relative mx-auto block w-full max-w-md rounded-none border border-[#C8A860]/50 bg-[#11223A] p-2 shadow-[0_24px_70px_rgba(0,0,0,0.65)] transition-all duration-300 hover:border-[#C8A860] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C8A860]"
+            className="inline-flex min-h-[54px] w-full items-center justify-center rounded-none border border-[#C8A860]/35 bg-[#11223A]/80 px-6 py-3.5 text-xs font-semibold uppercase tracking-[0.22em] text-[#C8A860] transition-colors hover:border-[#C8A860] sm:w-auto"
           >
-            <span className="relative block aspect-[9/16] w-full overflow-hidden">
-              <img
-                src={POSTER_SRC}
-                alt={art.alt}
-                decoding="sync"
-                className="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-[1.03]"
-              />
-              <span className="pointer-events-none absolute inset-x-0 bottom-0 flex items-center justify-between bg-gradient-to-t from-[#0A1628]/95 via-[#0A1628]/50 to-transparent px-4 py-3">
-                <span className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[#C8A860]">
-                  {art.caption}
-                </span>
-                <span className="text-[11px] uppercase tracking-[0.18em] text-[#F4F4F2]/80">
-                  {language === 'es' ? 'Ampliar' : 'Expand'}
-                </span>
-              </span>
-            </span>
+            {art.caption}
           </button>
         </div>
       </div>
