@@ -80,7 +80,7 @@ export function Hero() {
           src={BACKDROP_SRC}
           alt=""
           decoding="sync"
-          className="h-full w-full object-cover object-[50%_18%] opacity-70 contrast-105"
+          className="h-full w-full object-cover object-[50%_18%] opacity-100 contrast-105"
         />
       </div>
 
