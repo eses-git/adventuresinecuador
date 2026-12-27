@@ -17,9 +17,7 @@ function CategoryIcon({ index }: { index: number }) {
       aria-hidden="true"
       className="h-6 w-6 shrink-0"
     >
-      {index === 0 && (
-        <path d="M20.38 3.46 16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23z" />
-      )}
+      {index === 0 && <path d="m8 3 4 8 5-5 5 15H2L8 3z" />}
       {index === 1 && <path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z" />}
       {index === 2 && (
         <>
@@ -68,6 +66,23 @@ function CategoryIcon({ index }: { index: number }) {
           <path d="M10 6h4M10 10h4M10 14h4M10 18h4" />
         </>
       )}
+      {index === 9 && (
+        <path d="M20.38 3.46 16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23z" />
+      )}
+      {index === 10 && (
+        <>
+          <path d="M2 20v-8a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v8" />
+          <path d="M4 10V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v4" />
+          <path d="M12 4v6" />
+          <path d="M2 18h20" />
+        </>
+      )}
+      {index === 11 && (
+        <>
+          <path d="M15.2 22H8.8a2 2 0 0 1-2-1.79L5 3h14l-1.81 17.21A2 2 0 0 1 15.2 22Z" />
+          <path d="M6 12a5 5 0 0 1 6 0 5 5 0 0 0 6 0" />
+        </>
+      )}
     </svg>
   );
 }
@@ -81,12 +96,12 @@ export function Categories() {
   const filters: { id: FilterId; label: string }[] =
     language === 'es'
       ? [
-          { id: 'all', label: 'Las 9' },
+          { id: 'all', label: 'Las 12' },
           { id: 'trade', label: 'Mixto y Canje' },
           { id: 'lead', label: 'Efectivo y Principal' },
         ]
       : [
-          { id: 'all', label: 'All 9' },
+          { id: 'all', label: 'All 12' },
           { id: 'trade', label: 'Mixed & Trade' },
           { id: 'lead', label: 'Cash & Lead' },
         ];

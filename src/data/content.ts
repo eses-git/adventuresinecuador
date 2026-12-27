@@ -19,7 +19,6 @@ export interface Feature {
 
 export interface CategoryItem {
   name: string;
-  examples: string;
   scope: string;
   integration: string;
   modality: string;
@@ -278,7 +277,7 @@ export const content: Record<Language, LocalizedContent> = {
     },
     categories: {
       eyebrow: 'Exclusividad por categoría',
-      heading: '9 categorías oficiales de auspicio',
+      heading: '12 categorías oficiales de auspicio',
       intro: {
         exclusivity:
           'Exclusividad estricta: una sola marca por categoría durante toda la temporada. Sin competidores dentro de tu segmento, desde el primer episodio hasta el cierre.',
@@ -296,118 +295,127 @@ export const content: Record<Language, LocalizedContent> = {
         href: 'https://wa.me/593978975217?text=',
       },
       customSlot: {
-        title: '¿Tu marca no está en estas nueve categorías?',
+        title: '¿Tu marca no está en estas doce categorías?',
         body:
           'Existe un cupo único de Aliado Estratégico para marcas que quieren participar más allá de las categorías oficiales. Cuéntanos tu idea y diseñamos una alianza a tu medida.',
         ctas: [
           {
             label: 'Dirección General',
-            href: 'https://wa.me/593988463278?text=Hola%2C%20mi%20marca%20no%20est%C3%A1%20en%20las%20nueve%20categor%C3%ADas.%20Me%20interesa%20la%20opci%C3%B3n%20de%20Aliado%20Estrat%C3%A9gico%20de%20CIMA%3A%20Chimborazo.',
+            href: 'https://wa.me/593988463278?text=Hola%2C%20mi%20marca%20no%20est%C3%A1%20en%20las%20doce%20categor%C3%ADas.%20Me%20interesa%20la%20opci%C3%B3n%20de%20Aliado%20Estrat%C3%A9gico%20de%20CIMA%3A%20Chimborazo.',
           },
           {
             label: 'Dirección Comercial',
-            href: 'https://wa.me/593978975217?text=Hola%2C%20mi%20marca%20no%20est%C3%A1%20en%20las%20nueve%20categor%C3%ADas.%20Me%20interesa%20la%20opci%C3%B3n%20de%20Aliado%20Estrat%C3%A9gico%20de%20CIMA%3A%20Chimborazo.',
+            href: 'https://wa.me/593978975217?text=Hola%2C%20mi%20marca%20no%20est%C3%A1%20en%20las%20doce%20categor%C3%ADas.%20Me%20interesa%20la%20opci%C3%B3n%20de%20Aliado%20Estrat%C3%A9gico%20de%20CIMA%3A%20Chimborazo.',
           },
         ],
       },
       items: [
         {
-          name: 'Indumentaria y Equipo Outdoor',
-          examples: 'Chaquetas técnicas, calzado de montaña, mochilas, carpas y capas base.',
+          name: 'Equipo Técnico y Alta Montaña (Outdoor)',
           scope:
-            'Tu marca viste y equipa a la expedición de principio a fin: prendas técnicas, calzado, mochilas, carpas y capas base para el equipo y la ruta.',
+            'Calzado de montaña, chompas impermeables, mochilas técnicas, bastones, carpas, bolsas de dormir y gafas de sol/altura.',
           integration:
-            'El equipo utiliza tus productos en pantalla durante toda la temporada, con menciones de producto y planos de uso real en cada episodio.',
-          modality:
-            'Auspicio de temporada o canje estructurado de equipamiento para las 12 expediciones.',
+            'Presencia constante en pantalla. Es la prueba de fuego real: demostrar cómo responde el equipo técnico ante la lluvia, el frío y la exigencia de ruta, desde la Nariz del Diablo hasta las cumbres del Chimborazo.',
+          modality: 'Mixta (provisión de equipo real + aporte en efectivo).',
           statusLabel: 'Disponible',
         },
         {
-          name: 'Energía, Nutrición e Hidratación de Ruta',
-          examples: 'Bebidas isotónicas, geles energéticos, suplementos y alimentos ligeros.',
+          name: 'Energía y Nutrición de Ruta',
           scope:
-            'Tu marca alimenta e hidrata al equipo en movimiento: bebidas isotónicas, geles, suplementos y alimentos ligeros para la ruta.',
+            'Snacks energéticos, frutos secos, barras nutritivas, chocolate puro y café de origen.',
           integration:
-            'Los productos aparecen en los descansos, las cumbres y los momentos clave, ligados al rendimiento real del equipo.',
-          modality:
-            'Suministro de temporada o canje estructurado con presencia en momentos de ruta.',
+            'En trayectos interprovinciales y caminatas extensas, alimentarse y sostener el ritmo es parte esencial y auténtica del documental, sin guiones ni artificios.',
+          modality: 'Mixta (aporte en producto + patrocinio de episodio).',
           statusLabel: 'Disponible',
         },
         {
           name: 'Tecnología Portátil y Conectividad',
-          examples: 'GPS satelital, cámaras de acción, teléfonos satelitales y power banks.',
           scope:
-            'Tu tecnología mantiene a la expedición conectada y documentada: GPS satelital, cámaras, teléfonos satelitales y energía portátil.',
+            'Baterías externas (power banks), teléfonos resistentes, micrófonos de solapa, tarjetas de memoria, eSIM u operadoras móviles.',
           integration:
-            'Los dispositivos protagonizan la logística y la narrativa: geolocalización, comunicación y captura de la historia en vivo.',
-          modality:
-            'Auspicio de temporada o canje de equipos tecnológicos para la producción.',
+            'Al grabar de forma autónoma con equipo móvil y sin vehículo propio, la batería y la señal en terminales y montaña son el motor que hace posible documentar la historia.',
+          modality: 'Mixta o efectivo (ideal para marcas que buscan demostrar durabilidad y cobertura real).',
           statusLabel: 'Disponible',
         },
         {
-          name: 'Transporte, Logística y Hospitalidad Local',
-          examples: 'Transporte 4x4, hospedaje de montaña, equipaje y logística de ruta.',
+          name: 'Transporte, Logística y Seguros de Ruta',
           scope:
-            'Tu operación mueve y aloja a la expedición por Chimborazo: transporte 4x4, hospedaje, equipaje y logística de cada etapa.',
+            'Cooperativas de transporte, buses, camionetas de apoyo, agencias logísticas y aseguradoras de viaje/salud.',
           integration:
-            'Tu marca aparece como el motor del viaje: traslados, campamentos y hospitalidad integrados a la historia.',
-          modality:
-            'Alianza de ruta con presencia en una o varias expediciones, o transporte de temporada.',
+            'Nuestra narrativa transcurre literalmente en terminales, carreteras y traslados interprovinciales. La red de transporte y el respaldo de un seguro se integran como el soporte real en cada tramo del trayecto.',
+          modality: 'Aporte en efectivo + cobertura logística por parada.',
           statusLabel: 'Disponible',
         },
         {
           name: 'Banca, Pagos Digitales y Finanzas Personales',
-          examples: 'Tarjetas, billeteras digitales, seguros de viaje y soluciones fintech.',
           scope:
-            'Tu marca acompaña la economía de la aventura: tarjetas, billeteras digitales, seguros de viaje y soluciones financieras.',
+            'Aplicaciones de banca móvil, billeteras digitales y cooperativas de ahorro y crédito.',
           integration:
-            'Pagos, planificación y cobertura se integran de forma natural a los preparativos y al día a día de la ruta.',
-          modality:
-            'Auspicio oficial de categoría con activaciones financieras puntuales.',
+            'Representa la autonomía de un proyecto que recorre el Ecuador real, resolviendo boletos, alimentación y traslados en ruta de forma ágil y segura.',
+          modality: 'Auspiciante principal (aporte en efectivo).',
           statusLabel: 'Disponible',
         },
         {
           name: 'Salud, Protección y Cuidado Personal',
-          examples: 'Botiquines, protección solar, repelente y cuidado de la piel.',
           scope:
-            'Tu marca protege al equipo a gran altitud: botiquines, protección solar, repelente y cuidado personal.',
+            'Protector solar, bálsamo labial, cremas musculares, botiquín de montaña y cadenas de farmacias.',
           integration:
-            'El cuidado y la prevención aparecen como parte esencial de la preparación y la seguridad de cada salida.',
-          modality:
-            'Suministro de temporada o canje estructurado de productos de salud y cuidado.',
+            'El frío, el viento y la radiación de altura pasan factura. Mostrar el cuidado real en cámara conecta directamente con la credibilidad y la cercanía del relato.',
+          modality: 'Mixta (dotación de productos para ruta + aporte en efectivo).',
           statusLabel: 'Disponible',
         },
         {
           name: 'Gastronomía, Cafeterías y Productos Locales',
-          examples: 'Cafés de altura, chocolates, cocina local y productos de la provincia.',
           scope:
-            'Tu marca da sabor a la experiencia: cafés, gastronomía local y productos de la provincia de Chimborazo.',
+            'Cafeterías de especialidad, huecas tradicionales, panaderías artesanales, queseras, miel o emprendimientos gastronómicos de Chimborazo y la ruta.',
           integration:
-            'Los sabores locales aterrizan en la narrativa: pausas de café, cocina de ruta y productos del territorio en pantalla.',
-          modality:
-            'Alianza de producto con presencia en episodios o activaciones gastronómicas.',
+            'En cada parada de bus, pueblo o regreso de ruta, mostrar dónde come realmente el equipo y destacar sabores auténticos de la provincia.',
+          modality: 'Aporte en producto/consumo + patrocinio de episodio.',
           statusLabel: 'Disponible',
         },
         {
           name: 'Educación, Deportes y Bienestar Activo',
-          examples: 'Academias deportivas, programas de entrenamiento, bienestar y formación outdoor.',
           scope:
-            'Tu marca acompaña la preparación física y mental: academias, entrenamiento, bienestar y formación outdoor.',
+            'Gimnasios, centros de entrenamiento funcional, escuelas de montaña, institutos, universidades, academias de idiomas o clubes deportivos.',
           integration:
-            'El entrenamiento y el bienestar se integran como parte del camino hacia cada cima y cada episodio.',
-          modality:
-            'Alianza educativa o deportiva con presencia recurrente en la temporada.',
+            'Conecta la preparación física, mental y el espíritu de superación que exige pasar de los 2.400 m a los 6.263 m s. n. m. del Chimborazo.',
+          modality: 'Mixta (preparación física/capacitación + aporte en efectivo).',
           statusLabel: 'Disponible',
         },
         {
           name: 'Inmobiliaria, Construcción y Desarrollo Territorial',
-          examples: 'Proyectos inmobiliarios, construcción sostenible y desarrollo territorial en la provincia.',
           scope:
-            'Tu marca representa el arraigo y el desarrollo: proyectos inmobiliarios, construcción y desarrollo territorial en Chimborazo.',
+            'Constructoras, urbanizaciones, proyectos turísticos/glamping, ferreterías, materiales de construcción o firmas de arquitectura.',
           integration:
-            'El territorio y su transformación se cuentan como parte de la identidad de la serie y de la provincia.',
-          modality:
-            'Auspicio estratégico con narrativa de desarrollo territorial en la temporada.',
+            'El documental recorre territorio real, crecimiento urbano y rutas con potencial turístico en Ecuador; encaja con marcas que construyen país y apuestan por el desarrollo de la provincia.',
+          modality: 'Aporte en efectivo (ideal para marcas de ticket alto en temporada).',
+          statusLabel: 'Disponible',
+        },
+        {
+          name: 'Ropa Deportiva e Indumentaria Activa',
+          scope:
+            'Camisetas deportivas, buzos, licras, conjuntos de entrenamiento, uniformes del equipo y prendas ligeras de viaje.',
+          integration:
+            'Es la segunda piel del equipo durante los entrenamientos, los trayectos en carretera y las jornadas de caminata. Garantiza visibilidad constante de la marca en movimiento y en primer plano.',
+          modality: 'Mixta (provisión de indumentaria oficial del equipo + aporte en efectivo).',
+          statusLabel: 'Disponible',
+        },
+        {
+          name: 'Hoteles, Hospedaje y Descanso de Ruta',
+          scope:
+            'Hoteles, hosterías, posadas de montaña y complejos de descanso estratégico en los puntos clave de la expedición.',
+          integration:
+            'Detrás de cada gran jornada hay una base de operaciones real. El hotel oficial es el punto de descanso, recuperación, planificación y recarga de equipos antes y después de cada travesía.',
+          modality: 'Mixta (hospedaje oficial del equipo + aporte en efectivo / patrocinio de episodio).',
+          statusLabel: 'Disponible',
+        },
+        {
+          name: 'Agua y Bebidas Oficiales',
+          scope:
+            'Agua embotellada/mineral, bebidas hidratantes o isotónicas, refrescos naturales y bebidas energizantes.',
+          integration:
+            'La hidratación en altura y en carretera es vital y ocurre frente a cámara de forma natural. Posiciona a la marca como el respaldo líquido oficial en cada etapa de la aventura.',
+          modality: 'Mixta (dotación de producto para toda la expedición + patrocinio de episodio).',
           statusLabel: 'Disponible',
         },
       ],
@@ -546,7 +554,7 @@ export const content: Record<Language, LocalizedContent> = {
     },
     categories: {
       eyebrow: 'Category exclusivity',
-      heading: '9 Official Sponsorship Categories',
+      heading: '12 Official Sponsorship Categories',
       intro: {
         exclusivity:
           'Strict exclusivity: one brand per category for the entire season. No competitors within your segment, from the first episode to the finale.',
@@ -564,109 +572,127 @@ export const content: Record<Language, LocalizedContent> = {
         href: 'https://wa.me/593978975217?text=',
       },
       customSlot: {
-        title: 'Is your brand not in these nine categories?',
+        title: 'Is your brand not in these twelve categories?',
         body:
           "There is a single Strategic Partner slot for brands that want to participate beyond the official categories. Tell us your idea and we'll design a partnership tailored to you.",
         ctas: [
           {
             label: 'General Management',
-            href: 'https://wa.me/593988463278?text=Hi%2C%20my%20brand%20isn%27t%20in%20the%20nine%20categories.%20I%27m%20interested%20in%20the%20Strategic%20Partner%20option%20for%20CIMA%3A%20Chimborazo.',
+            href: 'https://wa.me/593988463278?text=Hi%2C%20my%20brand%20isn%27t%20in%20the%20twelve%20categories.%20I%27m%20interested%20in%20the%20Strategic%20Partner%20option%20for%20CIMA%3A%20Chimborazo.',
           },
           {
             label: 'Commercial Management',
-            href: 'https://wa.me/593978975217?text=Hi%2C%20my%20brand%20isn%27t%20in%20the%20nine%20categories.%20I%27m%20interested%20in%20the%20Strategic%20Partner%20option%20for%20CIMA%3A%20Chimborazo.',
+            href: 'https://wa.me/593978975217?text=Hi%2C%20my%20brand%20isn%27t%20in%20the%20twelve%20categories.%20I%27m%20interested%20in%20the%20Strategic%20Partner%20option%20for%20CIMA%3A%20Chimborazo.',
           },
         ],
       },
       items: [
         {
-          name: 'Outdoor Apparel & Gear',
-          examples: 'Technical jackets, mountain footwear, backpacks, tents and base layers.',
+          name: 'Technical & High-Mountain Gear (Outdoor)',
           scope:
-            'Your brand clothes and equips the expedition from start to finish: technical wear, footwear, backpacks, tents and base layers for the crew and the route.',
+            'Mountain footwear, waterproof jackets, technical backpacks, trekking poles, tents, sleeping bags and sun/altitude glasses.',
           integration:
-            'The crew uses your products on screen all season long, with product mentions and real-use shots in every episode.',
-          modality: 'Season sponsorship or a structured equipment barter for the 12 expeditions.',
+            'Constant on-screen presence. It is the real trial by fire: showing how technical gear responds to rain, cold and the demands of the route, from Nariz del Diablo all the way to the summits of Chimborazo.',
+          modality: 'Mixed (real gear provision + cash contribution).',
           statusLabel: 'Available',
         },
         {
-          name: 'Route Energy, Nutrition & Hydration',
-          examples: 'Isotonic drinks, energy gels, supplements and lightweight nutrition.',
+          name: 'Route Energy & Nutrition',
           scope:
-            'Your brand fuels and hydrates the crew on the move: isotonic drinks, gels, supplements and lightweight food for the route.',
+            'Energy snacks, nuts and dried fruits, nutrition bars, dark chocolate and single-origin coffee.',
           integration:
-            "Products appear at rest stops, summits and key moments, tied to the crew's real performance.",
-          modality: 'Season supply or a structured barter with presence in route moments.',
+            'On interprovincial journeys and long hikes, eating and keeping pace is an essential, authentic part of the documentary, with no scripts or set-ups.',
+          modality: 'Mixed (product contribution + episode sponsorship).',
           statusLabel: 'Available',
         },
         {
           name: 'Portable Tech & Connectivity',
-          examples: 'Satellite GPS, action cameras, satellite phones and power banks.',
           scope:
-            'Your technology keeps the expedition connected and documented: satellite GPS, cameras, satellite phones and portable power.',
+            'Power banks, rugged phones, lavalier microphones, memory cards, eSIMs or mobile network operators.',
           integration:
-            'Devices drive the logistics and the narrative: geolocation, communication and live capture of the story.',
-          modality: 'Season sponsorship or a tech-equipment barter for production.',
+            'By filming autonomously with mobile gear and no private vehicle, battery life and signal at terminals and on the mountain are the engine that makes documenting the story possible.',
+          modality: 'Mixed or cash (ideal for brands looking to prove durability and real coverage).',
           statusLabel: 'Available',
         },
         {
-          name: 'Local Transport, Logistics & Hospitality',
-          examples: '4x4 transport, mountain lodging, luggage and route logistics.',
+          name: 'Transport, Logistics & Route Insurance',
           scope:
-            'Your operation moves and hosts the expedition across Chimborazo: 4x4 transport, lodging, luggage and logistics for every stage.',
+            'Transport cooperatives, buses, support pickup trucks, logistics agencies and travel/health insurers.',
           integration:
-            'Your brand appears as the engine of the journey: transfers, camps and hospitality woven into the story.',
-          modality: 'Route partnership across one or several expeditions, or season-wide transport.',
+            'Our narrative literally takes place in terminals, roads and interprovincial transfers. The transport network and the backing of insurance weave in as the real support on every leg of the journey.',
+          modality: 'Cash contribution + per-stop logistics coverage.',
           statusLabel: 'Available',
         },
         {
           name: 'Banking, Digital Payments & Personal Finance',
-          examples: 'Cards, digital wallets, travel insurance and fintech solutions.',
           scope:
-            'Your brand powers the economy of the adventure: cards, digital wallets, travel insurance and financial solutions.',
+            'Mobile banking apps, digital wallets and savings & credit cooperatives.',
           integration:
-            'Payments, planning and coverage integrate naturally into the preparations and day-to-day of the route.',
-          modality: 'Official category sponsorship with targeted financial activations.',
+            'It represents the autonomy of a project travelling through the real Ecuador, handling tickets, food and transfers along the route quickly and securely.',
+          modality: 'Lead sponsor (cash contribution).',
           statusLabel: 'Available',
         },
         {
           name: 'Health, Protection & Personal Care',
-          examples: 'First-aid kits, sun protection, repellent and skincare.',
           scope:
-            'Your brand protects the crew at high altitude: first-aid kits, sun protection, repellent and personal care.',
+            'Sunscreen, lip balm, muscle creams, mountain first-aid kits and pharmacy chains.',
           integration:
-            'Care and prevention appear as an essential part of the preparation and safety of every outing.',
-          modality: 'Season supply or a structured barter of health and care products.',
+            'Cold, wind and high-altitude radiation take their toll. Showing real care on camera connects directly with the credibility and closeness of the story.',
+          modality: 'Mixed (route product supply + cash contribution).',
           statusLabel: 'Available',
         },
         {
           name: 'Gastronomy, Cafés & Local Products',
-          examples: 'High-altitude coffees, chocolates, local cuisine and regional products.',
           scope:
-            'Your brand adds flavor to the experience: coffees, local gastronomy and products from the province of Chimborazo.',
+            'Specialty cafés, traditional eateries, artisan bakeries, cheese makers, honey or gastronomic ventures from Chimborazo and the route.',
           integration:
-            'Local flavors land in the narrative: coffee breaks, route cuisine and regional products on screen.',
-          modality: 'Product partnership with presence in episodes or gastronomic activations.',
+            'At every bus stop, town or return from the trail, we show where the crew actually eats and highlight authentic flavors from the province.',
+          modality: 'Product/consumption contribution + episode sponsorship.',
           statusLabel: 'Available',
         },
         {
           name: 'Education, Sports & Active Wellness',
-          examples: 'Sports academies, training programs, wellness and outdoor education.',
           scope:
-            'Your brand supports physical and mental preparation: academies, training, wellness and outdoor education.',
+            'Gyms, functional training centers, mountain schools, institutes, universities, language academies or sports clubs.',
           integration:
-            'Training and wellness integrate as part of the path toward every summit and every episode.',
-          modality: 'Educational or sports partnership with recurring presence across the season.',
+            "It connects the physical and mental preparation and the spirit of perseverance required to go from 2,400 m to Chimborazo's 6,263 m above sea level.",
+          modality: 'Mixed (physical training/education + cash contribution).',
           statusLabel: 'Available',
         },
         {
           name: 'Real Estate, Construction & Territorial Development',
-          examples: 'Real estate projects, sustainable construction and territorial development in the province.',
           scope:
-            'Your brand represents rootedness and development: real estate projects, construction and territorial development in Chimborazo.',
+            'Construction companies, residential developments, tourism/glamping projects, hardware stores, building materials or architecture firms.',
           integration:
-            'The territory and its transformation are told as part of the identity of the series and the province.',
-          modality: 'Strategic sponsorship with a territorial-development narrative across the season.',
+            "The documentary travels through real territory, urban growth and routes with tourism potential in Ecuador; it fits brands that build the country and bet on the province's development.",
+          modality: 'Cash contribution (ideal for high-ticket brands during the season).',
+          statusLabel: 'Available',
+        },
+        {
+          name: 'Sportswear & Active Apparel',
+          scope:
+            'Sports shirts, hoodies, leggings, training sets, team uniforms and lightweight travel clothing.',
+          integration:
+            "It is the crew's second skin during training, road journeys and hiking days. It guarantees constant brand visibility in motion and in the foreground.",
+          modality: 'Mixed (official team apparel provision + cash contribution).',
+          statusLabel: 'Available',
+        },
+        {
+          name: 'Hotels, Lodging & Route Rest',
+          scope:
+            'Hotels, lodges, mountain inns and strategic rest complexes at the key points of the expedition.',
+          integration:
+            'Behind every great day there is a real base of operations. The official hotel is the point of rest, recovery, planning and recharging of gear before and after each crossing.',
+          modality: 'Mixed (official team lodging + cash contribution / episode sponsorship).',
+          statusLabel: 'Available',
+        },
+        {
+          name: 'Official Water & Beverages',
+          scope:
+            'Bottled/mineral water, hydrating or isotonic drinks, natural refreshments and energy drinks.',
+          integration:
+            'Hydration at altitude and on the road is vital and happens on camera naturally. It positions the brand as the official liquid support at every stage of the adventure.',
+          modality: 'Mixed (product supply for the entire expedition + episode sponsorship).',
           statusLabel: 'Available',
         },
       ],
